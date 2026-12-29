@@ -1,0 +1,10 @@
+config.json
+reviews-*.json
+*.tmp
+*.lock
+*.log
+.env*
+node_modules/
+work/
+outputs/
+*.zip
